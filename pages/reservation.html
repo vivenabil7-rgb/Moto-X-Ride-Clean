@@ -13,11 +13,12 @@
   <main class="wrap">
     <h1>Réservez votre lavage</h1>
     <form id="booking">
-      <label>Nom <input name="nom" required autocomplete="name"></label>
-      <label>Forfait <select name="forfait"><option>Mini Pro Wash ($2)</option><option>Pro Wash ($5)</option><option>Ultimate X ($9)</option></select></label>
-      <label>Votre moto <input name="moto" required></label>
-      <label>Date souhaitée <input name="date" type="date" required></label>
-      <label>Lieu <input name="lieu" required></label>
+      <label>Nom <input name="Nom" required autocomplete="family-name"></label>
+      <label>Prénom <input name="Prénom" required autocomplete="given-name"></label>
+      <label>Date du lavage <input name="Date" type="date" required></label>
+      <label>Heure <input name="Heure" type="time" required></label>
+      <label>Lieu <input name="Lieu" required></label>
+      <label>Genre de moto <input name="Moto" placeholder="Ex. : Yamaha R1" required></label>
       <button class="btn" type="submit">Envoyer sur WhatsApp</button>
     </form>
     <section>

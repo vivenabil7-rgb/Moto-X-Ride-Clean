@@ -55,3 +55,4 @@ section h2 { font-size:2rem; line-height:1.2; margin-bottom:16px; }
 form label { display:block; margin-bottom:16px; font-weight:700; }
 input,select { display:block; width:100%; max-width:480px; font:inherit; padding:12px; margin-top:6px; background:var(--white); color:var(--black); border:3px solid var(--blue); border-radius:10px; }
 button.btn { width:100%; max-width:480px; cursor:pointer; }
+.btn-noir { background:var(--black); margin-top:40px; }
