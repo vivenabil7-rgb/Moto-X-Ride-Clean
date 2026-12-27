@@ -1,90 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moto X Wash – Ride Clean, Ride Proud</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&family=Barlow+Condensed:ital,wght@1,800&display=swap');
-:root{color-scheme:light;--cream:#FFF5E4;--coral:#FF6F59;--blue:#11305E;--white:#FFFDF8}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--cream);color:var(--blue);font:500 1.2rem/1.5 Barlow,Arial,sans-serif}
-header{background:var(--blue);color:var(--cream);padding:40px 20px 56px;border-bottom:12px solid var(--coral)}
-.wrap{max-width:960px;margin:0 auto}
-h1,h2,.price,.brand{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-style:italic;font-weight:800;line-height:1.05}
-.brand{font-size:1.8rem;color:var(--coral);margin-bottom:28px}
-h1{font-size:clamp(2.6rem,11vw,5rem);margin-bottom:18px}
-header p{max-width:34em;margin-bottom:28px}
-.btn{display:block;background:var(--coral);color:var(--blue);text-align:center;text-decoration:none;font-weight:700;font-size:1.4rem;padding:20px 24px;border-radius:14px}
-.btn:focus-visible{outline:4px solid currentColor;outline-offset:3px}
-header .btn:focus-visible{outline-color:var(--cream)}
-@media(min-width:600px){.btn{display:inline-block;min-width:360px}}
-main{padding:44px 20px}
-h2{font-size:2.4rem;margin-bottom:24px}
-.plans{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-article{background:var(--white);border:3px solid var(--blue);border-radius:18px;padding:24px}
-article.top{background:var(--blue);color:var(--cream);border-color:var(--coral);border-width:5px}
-h3{font-size:1.4rem}
-.price{font-size:4.5rem;margin:4px 0 12px;padding-bottom:8px;border-bottom:4px solid var(--coral)}
-ul{list-style:none}
-li{padding:6px 0 6px 28px;position:relative}
-li::before{content:"✓";position:absolute;left:0;font-weight:700;color:var(--coral)}
-footer{text-align:center;padding:12px 20px 48px}
-footer h2{margin-bottom:20px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Moto X Wash</title>
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="brand">Moto X Wash</div>
+  <header id="site-header"></header>
+  <main class="wrap">
     <h1>Welcome to Moto X – Ride Clean, Ride Proud</h1>
     <p>For people who are unable to take their motorcycles to a wash facility, or those who simply do not have the time.</p>
-    <a class="btn" href="https://wa.me/212640395666?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%BA%D8%B3%D9%84%20%D9%85%D9%88%D8%B7%D9%88%D8%B1%D9%8A.">Message us on WhatsApp</a>
-  </div>
-</header>
-
-<main class="wrap">
-  <h2>Choose your wash</h2>
-  <div class="plans">
-    <article>
-      <h3>MINI PRO WASH</h3>
-      <div class="price">$2</div>
-      <ul lang="fr">
-        <li>Lavage extérieur</li>
-        <li>Nettoyage des jantes</li>
-        <li>Rinçage</li>
-        <li>Séchage</li>
-      </ul>
-    </article>
-    <article>
-      <h3>PRO WASH</h3>
-      <div class="price">$5</div>
-      <ul lang="fr">
-        <li>Lavage complet</li>
-        <li>Nettoyage des jantes</li>
-        <li>Nettoyage moteur extérieur</li>
-        <li>Nettoyage de la chaîne</li>
-        <li>Séchage et finition brillante</li>
-      </ul>
-    </article>
-    <article class="top">
-      <h3>ULTIMATE X</h3>
-      <div class="price">$9</div>
-      <ul lang="fr">
-        <li>Lavage complet premium</li>
-        <li>Dégraissage</li>
-        <li>Nettoyage approfondi de la chaîne</li>
-        <li>Polissage</li>
-        <li>Protection de la carrosserie</li>
-        <li>Finition haut de gamme</li>
-      </ul>
-    </article>
-  </div>
-</main>
-
-<footer>
-  <h2>Ready for a clean bike?</h2>
-  <a class="btn" href="https://wa.me/212640395666?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%BA%D8%B3%D9%84%20%D9%85%D9%88%D8%B7%D9%88%D8%B1%D9%8A.">Message us on WhatsApp</a>
-</footer>
+    <a class="btn" data-whatsapp href="https://wa.me/212640395666">Message us on WhatsApp</a>
+    <p><a href="pages/pricing.html">See our prices</a></p>
+  </main>
+  <footer id="site-footer"></footer>
 </body>
 </html>
