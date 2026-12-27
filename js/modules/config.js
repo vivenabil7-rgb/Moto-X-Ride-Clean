@@ -4,7 +4,6 @@ export const SITE = {
   message: 'سلام بغيت نغسل موطوري.',
   links: [
     { label: 'Accueil', path: 'index.html' },
-    { label: 'Tarifs', path: 'pages/pricing.html' },
-    { label: 'Contact', path: 'pages/contact.html' }
+    { label: 'Réservation', path: 'pages/reservation.html' }
   ]
 };
