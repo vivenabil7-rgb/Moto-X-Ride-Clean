@@ -13,9 +13,9 @@ export function renderLayout() {
   }).join('');
 
   document.querySelector('#site-header').innerHTML =
-    `<a class="brand" href="${new URL('index.html', root).href}">${SITE.name}</a>
-     <nav aria-label="Main">${links}</nav>`;
+    `<a class="brand" href="${new URL('index.html', root).href}"><img src="${new URL('assets/images/logo.svg',root).href}" alt="${SITE.name}" width="270" height="64"></a>
+     <nav aria-label="Menu principal">${links}</nav>`;
 
   document.querySelector('#site-footer').innerHTML =
-    `© ${new Date().getFullYear()} ${SITE.name}. Ride Clean, Ride Proud.`;
+    `© ${new Date().getFullYear()} ${SITE.name}. Roulez propre, roulez fier.`;
 }

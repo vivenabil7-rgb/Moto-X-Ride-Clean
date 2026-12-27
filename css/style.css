@@ -1,21 +1,54 @@
-:root { --cream:#fff5e4; --coral:#ff6f59; --blue:#11305e; }
+:root {
+  --black:#07090c;
+  --black-soft:#111827;
+  --white:#ffffff;
+  --blue:#1464a5;
+  --blue-light:#4da3dc;
+  --blue-dark:#09263f;
+}
 * { box-sizing:border-box; margin:0; padding:0; }
-body { min-height:100vh; display:flex; flex-direction:column; background:var(--cream); color:var(--blue); font:1.2rem/1.5 system-ui,sans-serif; }
-.wrap { width:100%; max-width:960px; margin:0 auto; padding:40px 20px; flex:1; }
-h1 { font-size:clamp(2.3rem,9vw,4rem); line-height:1.1; margin-bottom:20px; }
+body {
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background:var(--black);
+  color:var(--white);
+  font:1.2rem/1.5 system-ui,sans-serif;
+}
+.wrap {
+  width:100%;
+  max-width:960px;
+  margin:auto;
+  padding:40px 20px;
+  flex:1;
+  text-shadow:0 2px 10px rgba(0,0,0,.8);
+}
+h1 { font-size:clamp(2.3rem,9vw,4rem); line-height:1.1; margin-bottom:20px; color:var(--white); }
 p { margin-bottom:20px; }
-a { color:var(--blue); }
-#site-header { background:var(--blue); border-bottom:8px solid var(--coral); padding:16px 20px; }
-#site-header a { color:var(--cream); text-decoration:none; font-weight:700; }
+a { color:var(--blue-light); }
+#site-header { background:rgba(7,9,12,.94); border-bottom:8px solid var(--blue); padding:16px 20px; }
+#site-header a { color:var(--white); text-decoration:none; font-weight:700; }
 .brand { display:block; font-size:1.7rem; margin-bottom:8px; }
 nav { display:flex; gap:20px; }
-nav a[aria-current="page"] { text-decoration:underline 4px var(--coral); text-underline-offset:8px; }
-#site-footer { background:var(--blue); color:var(--cream); text-align:center; padding:24px 20px; }
-.btn { display:block; background:var(--coral); text-align:center; text-decoration:none; font-weight:700; font-size:1.3rem; padding:18px 24px; border-radius:14px; margin:12px 0 24px; }
+nav a[aria-current="page"] { text-decoration:underline 4px var(--blue-light); text-underline-offset:8px; }
+#site-footer { background:rgba(7,9,12,.94); color:var(--white); text-align:center; padding:24px 20px; }
+.btn { display:block; background:var(--blue); color:var(--white); text-align:center; text-decoration:none; font-weight:700; font-size:1.3rem; padding:18px 24px; border:2px solid var(--white); border-radius:14px; margin:12px 0 24px; }
 .plans { display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); margin-bottom:24px; }
-.card { background:#fffdf8; border:3px solid var(--blue); border-radius:18px; padding:24px; }
+.card { background:rgba(7,9,12,.9); border:3px solid var(--blue-light); border-radius:18px; padding:24px; color:var(--white); }
 .card h2 { font-size:1.4rem; }
-.price { font-size:3.5rem; font-weight:800; border-bottom:4px solid var(--coral); margin-bottom:12px; }
+.price { font-size:3.5rem; font-weight:800; border-bottom:4px solid var(--blue); margin-bottom:12px; color:var(--white); }
 .card ul { padding-left:1.2em; }
 @media (min-width:600px) { .btn { display:inline-block; min-width:340px; } .brand { margin:0; }
   #site-header { display:flex; justify-content:space-between; align-items:center; } }
+body::before { content:""; position:fixed; inset:0; z-index:-1;
+  background:linear-gradient(rgba(7,9,12,.6),rgba(7,9,12,.85)),
+    url("../assets/images/sportbike-wash.jpg") center / cover,
+    url("../assets/images/motorcycle-wash.jpg") center 44% / cover; }
+.brand img { display:block; width:210px; max-width:100%; }
+h1,h2,.btn { font-style:italic; }
+section { margin-top:56px; }
+section h2 { font-size:2rem; line-height:1.2; margin-bottom:16px; }
+.steps { padding-left:1.3em; }
+.steps li { margin-bottom:12px; }
+.slogan { background:var(--blue); transform:skewY(-3deg); padding:28px 20px; text-align:center; text-shadow:none; }
+.slogan p { font:italic 900 clamp(2rem,9vw,3.5rem)/1.1 system-ui,sans-serif; margin:0; }

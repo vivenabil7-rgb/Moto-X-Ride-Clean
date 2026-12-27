@@ -3,8 +3,8 @@ export const SITE = {
   phone: '212640395666',
   message: 'سلام بغيت نغسل موطوري.',
   links: [
-    { label: 'Home', path: 'index.html' },
-    { label: 'Prices', path: 'pages/pricing.html' },
+    { label: 'Accueil', path: 'index.html' },
+    { label: 'Tarifs', path: 'pages/pricing.html' },
     { label: 'Contact', path: 'pages/contact.html' }
   ]
 };
