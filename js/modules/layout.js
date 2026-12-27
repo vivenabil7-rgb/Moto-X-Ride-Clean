@@ -16,6 +16,13 @@ export function renderLayout() {
     `<a class="brand" href="${new URL('index.html', root).href}"><img src="${new URL('assets/images/logo.svg',root).href}" alt="${SITE.name}" width="270" height="64"></a>
      <nav aria-label="Menu principal">${links}</nav>`;
 
+  if (SITE.annonce) {
+    const bandeau = document.createElement('p');
+    bandeau.className = 'annonce';
+    bandeau.textContent = SITE.annonce;
+    document.querySelector('#site-header').after(bandeau);
+  }
+
   document.querySelector('#site-footer').innerHTML =
     `© ${new Date().getFullYear()} ${SITE.name}. Roulez propre, roulez fier.`;
 }
